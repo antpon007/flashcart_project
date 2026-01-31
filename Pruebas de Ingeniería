@@ -1,0 +1,15 @@
+1. Reto de Flexibilidad: Guarda dos carritos con estructuras JSON totalmente distintas.
+¿Te ha dado algún error de "columna inexistente"? (Esto es la ventaja Schema-less de
+NoSQL). 
+
+-no me ha dado error, todo se guarda sin importar que tenga estructura distinta
+
+2. Reto de Carga: Registra 5 clientes con carritos pesados (muchos productos). Observa
+el gráfico de barras: ¿Cuál es el cliente que más recursos le cuesta a tu servidor?
+
+- el cliente que mas datos tiene en el JSON, el que mas propiedades tiene del objeto.
+
+3. Reto de Resiliencia: Deja pasar un minuto, pulsa el botón de limpieza TTL y observa
+cómo el gráfico de memoria RAM vuelve a cero.
+
+exacto, ahora sale Claves eliminadas: 5 y No hay datos en la caché para analizar.
